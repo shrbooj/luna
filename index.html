@@ -572,15 +572,21 @@
         @media (max-width: 768px) {
             nav {
                 padding: 1.5rem 5%;
+                flex-direction: column; /* This stacks the links under the logo */
+                gap: 1rem; /* Adds some breathing room between the logo and links */
             }
             
             .nav-links {
-                gap: 2rem;
+                gap: 1.5rem; /* Adjusts the space between the individual links */
+                justify-content: center; /* Centers the links under the logo */
+                flex-wrap: wrap; /* Ensures the links wrap to a new line on very tiny screens */
             }
             
             .nav-links a {
                 font-size: 0.75rem;
             }
+            
+            /* ... leave the rest of your 768px media query exactly as it is ... */
             
             .hero-content h1 {
                 font-size: 2.5rem;
